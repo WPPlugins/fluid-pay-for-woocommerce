@@ -1,0 +1,38 @@
+*** Fluid Pay Payment Gateway for WooCommerce Changelog ***
+
+2026-12-08
+* The order key is no longer added to the order-pay page.
+* Order-fees, webhook and cron permission checks fail early.
+
+2026-12-02
+* Prefix every plugin name with fppmgwwc.
+* Sanitize fingerprint, webhook, upload and request input.
+* Store support attachments in a protected temporary folder.
+* Payment settings require the manage_woocommerce capability.
+* Order-pay fee preview requires a nonce.
+* Escape gateway values in order notes.
+* Gateway logo only in the admin payments list.
+* Require WordPress 6.9 and WooCommerce 9.0.
+* Fix paying with a saved card or bank account on the Blocks checkout.
+
+2026-11-26
+* Default processor option in the processor selects.
+* Saved payment methods are limited to the current environment and merchant.
+* Environment and merchant ID shown on orders and subscriptions.
+* Refunds and webhooks check the merchant.
+* Saved card shown next to the subscription payment method.
+* Merchant ID and processors stay in sync with the API key.
+* Subscription dates can be edited.
+* Webhook button shows "Create" or "Recreate".
+* No Level 3 fields in line items; SKUs and names fit the API limits.
+* Fix the flat fee amount on the settings page.
+
+2026-11-16
+* Load the device fingerprint library from the Fluid Pay host instead of shipping it in the plugin.
+* Send the Blocks checkout fingerprint with the payment method data instead of intercepting the Store API request.
+
+2026-11-12
+* Collect a device fingerprint at checkout and send it with the card or ACH transaction. Paste the fingerprint PEM under Configure connection for the active environment.
+
+2026-10-26 - version 1.0.0
+* Initial release.

@@ -1,0 +1,10 @@
+export const  PLUGIN_TITLE = "Fluid Pay";
+export const  PLUGIN_ID = "fppmgwwc";
+export const  PLUGIN_SLUG = "fppmgwwc";
+export const  REST_NAMESPACE = PLUGIN_SLUG+'/v1';
+export const  PAYMENT_TOKEN_ID = PLUGIN_ID+'_token';
+export const  CARD_GATEWAY_ID = PLUGIN_ID+'_card';
+export const  ACH_GATEWAY_ID  = PLUGIN_ID+'_ach';
+export const  CC_BIN_FIELD = PLUGIN_ID+'_cc_bin_field';
+export const  ADMIN_SETTINGS_ROOT_ID = PLUGIN_SLUG+'-settings-root';
+export const AMOUNT_CALCULATION_ERROR_MESSAGE        = "We couldn't calculate the transaction fees. Please try again.";

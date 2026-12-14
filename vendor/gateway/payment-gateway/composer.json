@@ -1,0 +1,43 @@
+{
+  "name": "gateway/payment-gateway",
+  "description": "SDK for Payment Gateway.",
+  "type": "sdk",
+  "license": "GPL-2.0-or-later",
+  "prefer-stable": true,
+  "minimum-stability": "dev",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10",
+    "woocommerce/woocommerce-sniffs": "^0.1.3"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true,
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true,
+      "composer/installers": false
+    },
+    "audit": {
+      "ignore": {
+        "PKSA-mh9b-91zm-m1gy": "wp-coding-standards/wpcs is a dev-only lint dependency (via woocommerce/woocommerce-sniffs), never shipped with the SDK."
+      }
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "PaymentGateway\\": "src/"
+    },
+    "classmap": [
+      "compat/JsonMapper_Exception.php"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "PaymentGateway\\Tests\\": "tests/phpunit/"
+    }
+  }
+}

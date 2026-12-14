@@ -1,0 +1,11 @@
+<?php declare(strict_types=1);
+
+namespace PaymentGateway\Types\Recurring\AddOn;
+
+class CreateRequest {
+	public string $name;
+	public string $description;
+	public ?int $amount;
+	public ?int $percentage;
+	public int $duration;
+}

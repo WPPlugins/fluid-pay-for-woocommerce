@@ -1,0 +1,56 @@
+{
+  "name": "fp/fppmgwwc",
+  "description": "Integration for Fluid Pay.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "prefer-stable": true,
+  "minimum-stability": "dev",
+  "require": {
+    "php": ">=8.1",
+    "ext-json": "*",
+    "gateway/payment-gateway": "^0.14.2"
+  },
+  "require-dev": {
+    "fakerphp/faker": "^1.18",
+    "phpunit/phpunit": "^9.5",
+    "woocommerce/subscriptions-core": "^1",
+    "woocommerce/woocommerce-sniffs": "^0.1.2",
+    "yoast/phpunit-polyfills": "^1.0"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true,
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true,
+      "composer/installers": false
+    },
+    "audit": {
+      "ignore": {
+        "PKSA-mh9b-91zm-m1gy": "wp-coding-standards/wpcs is a dev-only lint dependency (via woocommerce/woocommerce-sniffs), never shipped in the plugin build; see .distignore/bin/build.sh."
+      }
+    },
+    "platform": {
+      "php": "8.1.34"
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "FpPmGwWc\\": "includes/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "FpPmGwWc\\Tests\\": "tests/phpunit/src/"
+    }
+  },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "git@bitbucket.org:fluidpay/fluidpay-php.git"
+    },
+    {
+      "type": "git",
+      "url": "https://github.com/Automattic/woocommerce-subscriptions-core.git"
+    }
+  ]
+}
